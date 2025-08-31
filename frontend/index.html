@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Funcionários</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Sistema de Funcionários</h1>
+
+  <section id="form-section">
+    <h2>Cadastrar Funcionário</h2>
+    <form id="form-funcionario">
+      <input type="text" name="nome" placeholder="Nome" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="text" name="matricula" placeholder="Matrícula" required>
+      <input type="password" name="senha" placeholder="Senha" required>
+      <label>
+        <input type="checkbox" name="is_admin"> Admin
+      </label>
+      <button type="submit">Cadastrar</button>
+    </form>
+  </section>
+
+  <section id="list-section">
+    <h2>Lista de Funcionários</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th><th>Nome</th><th>Email</th><th>Matrícula</th><th>Admin</th><th>Ações</th>
+        </tr>
+      </thead>
+      <tbody id="tabela-funcionarios"></tbody>
+    </table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+flask
+flask-cors
+python-dotenv
+SQLAlchemy
+mysql-connector-python
+# ou pymysql (se usar no DATABASE_URL: mysql+pymysql://...)
+gunicorn
+ven
